@@ -1,0 +1,156 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background: #fff;
+    width: 100%;
+    max-width: 420px;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,.2);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.input-area {
+    display: flex;
+    gap: 10px;
+}
+
+.input-area input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.input-area button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    background: #2c5364;
+    color: #fff;
+    cursor: pointer;
+}
+
+.input-area button:hover {
+    opacity: 0.9;
+}
+
+ul {
+    list-style: none;
+    margin-top: 20px;
+}
+
+li {
+    background: #f2f2f2;
+    margin-bottom: 5px;
+    padding: 5px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: all 0.2s ease;
+}
+.filtro {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.filtro button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    background: #2c5364;
+    color: #fff;
+    cursor: pointer;
+    align-items: center;
+}
+.filtro button:hover {
+    opacity: 0.9;
+}
+
+
+li.done {
+    text-decoration: line-through;
+    opacity: 0.6;
+    transform: scale(0.98);
+}
+
+.actions button {
+    margin-left: 5px;
+    border: none;
+    padding: 5px 8px;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+.actions .done-btn {
+    background: #4CAF50;
+    color: white;
+}
+
+.actions .edit-btn {
+    background: #ffc107;
+}
+
+.actions .delete-btn {
+    background: #f44336;
+    color: white;
+}
+.checagem {
+    height: 15px;
+    width: 30px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.li, .checagem {
+    display: flex;
+    align-items: center;
+}
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.texto {
+  flex: 1;
+  word-break: break-word;
+  overflow-wrap: break-word;
+}
+
+.acoes {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+.mostrar-info {
+  flex: 1;
+  word-break: break-word;
+  overflow-wrap: break-word;
+}
+
+.active{
+    font-weight: bold;
+    transform: scale(1.05);
+    box-shadow: 0 0 6px rgba(0, 0, 0, .3);
+}
